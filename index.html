@@ -29,23 +29,23 @@
     <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
 
     <script>
-        // 1. Hàm hiển thị thông tin (Thay đổi nội dung DOM)
+        // 1. Hàm hiển thị thông tin
         function showInfo(name, description) {
             // Lấy các phần tử bằng ID
             const nameElement = document.getElementById('lang-name');
             const descElement = document.getElementById('lang-desc');
 
-            // Thay đổi nội dung bên trong (innerHTML hoặc innerText)
+            // Thay đổi nội dung bên trong innerHTML hoặc innerText
             nameElement.innerText = name;
             descElement.innerText = description;
 
-            // Đổi màu chữ ngẫu nhiên để demo style manipulation
+            // Đổi màu chữ ngẫu nhiên để demo
             nameElement.style.color = "#007bff";
         }
 
-        // 2. Hàm đổi chế độ tối (Thao tác với Class trong DOM)
+        // 2. Hàm đổi chế độ tối
         function toggleDarkMode() {
-            // Thêm hoặc xóa class 'dark-mode' vào thẻ body
+            // Thêm hoặc xóa class dark-mode vào thẻ body
             document.body.classList.toggle('dark-mode');
         }
     </script>
