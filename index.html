@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Programming Languages - DOM Demo</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="CSS/style1_1.css">
+</head>
+<body>
+
+    <h1>Select a Programming Language</h1>
+    
+    <div class="container">
+        <div class="card" onclick="showInfo('Python', 'Python is a high-level, beginner-friendly language. It is widely used in Artificial Intelligence (AI), Machine Learning, Data Analysis, and web development. Its syntax is very clear, making it easy to read and write.')">
+            <h3>Python</h3>
+        </div>
+        <div class="card" onclick="showInfo('JavaScript', 'JavaScript is the core language of the web. It brings websites to life by adding interactivity, animations, and dynamic content. Today, it is used both on the client-side (Frontend) and server-side (Backend with Node.js).')">
+            <h3>JavaScript</h3>
+        </div>
+        <div class="card" onclick="showInfo('Java', 'Java is a powerful, object-oriented programming language. It follows the Write Once, Run Anywhere principle. It is highly popular for building large enterprise applications, banking systems, and Android mobile apps.')">
+            <h3>Java</h3>
+        </div>
+    </div>
+
+    <div id="display-area">
+        <h2 id="lang-name">Click a language above</h2>
+        <p id="lang-desc">Information will appear here.</p>
+    </div>
+
+    <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+    <script>
+        // 1. Hàm hiển thị thông tin (Thay đổi nội dung DOM)
+        function showInfo(name, description) {
+            // Lấy các phần tử bằng ID
+            const nameElement = document.getElementById('lang-name');
+            const descElement = document.getElementById('lang-desc');
+
+            // Thay đổi nội dung bên trong (innerHTML hoặc innerText)
+            nameElement.innerText = name;
+            descElement.innerText = description;
+
+            // Đổi màu chữ ngẫu nhiên để demo style manipulation
+            nameElement.style.color = "#007bff";
+        }
+
+        // 2. Hàm đổi chế độ tối (Thao tác với Class trong DOM)
+        function toggleDarkMode() {
+            // Thêm hoặc xóa class 'dark-mode' vào thẻ body
+            document.body.classList.toggle('dark-mode');
+        }
+    </script>
+</body>
+</html>
